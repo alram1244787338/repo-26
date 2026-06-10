@@ -5,3 +5,7 @@ coverage/
 *.db
 .DS_Store
 .env
+# Build artifacts
+.pnpm-store
+dist
+node_modules
